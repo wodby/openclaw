@@ -17,7 +17,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  OPENCLAW2026: '2026.11.12'
+  OPENCLAW2026: '2026.11.13'
 
 jobs:
   setup:
