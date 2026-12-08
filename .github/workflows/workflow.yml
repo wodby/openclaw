@@ -17,7 +17,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  OPENCLAW2026: '2026.12.4'
+  OPENCLAW_VER: '2026.12.5'
 
 jobs:
   setup:
@@ -29,7 +29,7 @@ jobs:
         run: |
           cat << 'EOF' > versions.json
           [
-            {"key": "openclaw2026", "version": "${{ env.OPENCLAW2026 }}", "latest": "1", "latest_major": "1"}
+            {"key": "openclaw", "version": "${{ env.OPENCLAW_VER }}", "latest": "1", "latest_major": "1"}
           ]
           EOF
           echo "openclaw-versions=$(cat versions.json | jq -c .)" >> $GITHUB_OUTPUT
