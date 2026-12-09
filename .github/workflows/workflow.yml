@@ -17,7 +17,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  OPENCLAW_VER: '2026.12.5'
+  OPENCLAW_VER: '2026.12.6'
 
 jobs:
   setup:
